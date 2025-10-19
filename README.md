@@ -1,11 +1,12 @@
-
 # 👋 Hi, I'm Claire Anita!
 
 ### 💻 About Me
-I'm a passionate **developer and tech enthusiast** from Kenya 🇰🇪.  
+I'm a passionate **Full Stack Developer** and **Software Engineering graduate** from **Moringa School** 🇰🇪.  
 I enjoy creating **clean, modern, and functional applications** — from web platforms to mobile apps and desktop tools.
 
-- 🌱 Currently learning **Python, Flask, React, and Flutter**
+- 🎓 **Moringa School Alumna** – Studied **Software Engineering**
+- 💻 Skilled in both **frontend** and **backend** development
+- 🌱 Currently exploring **Flask**, **React**, and **Flutter**
 - 💡 Interested in **Software Engineering**, **Web Development**, and **Cybersecurity**
 - 🚀 Recent project: [Amazing Calculator](https://github.com/AnitaNamjoon/amazing-calculator)
 - 🎯 Goal: Build impactful, user-friendly tech solutions and share my learning journey on GitHub
@@ -51,6 +52,11 @@ I enjoy creating **clean, modern, and functional applications** — from web pla
 ### 📊 GitHub Stats
 ![Anita's GitHub stats](https://github-readme-stats.vercel.app/api?username=AnitaNamjoon&show_icons=true&theme=tokyonight)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AnitaNamjoon&layout=compact&theme=tokyonight)
+
+---
+
+⭐ **Check out my latest projects below and feel free to collaborate!**
+
 
 ---
 
